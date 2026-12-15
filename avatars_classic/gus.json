@@ -1,0 +1,31 @@
+{
+  "name": "gus",
+  "role": "Gus, the main kid: goofy, brave, always gets into trouble (our star)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#EAB892",
+    "torso": "#EAB892",
+    "left_arm": "#EAB892",
+    "right_arm": "#EAB892",
+    "left_leg": "#EAB892",
+    "right_leg": "#EAB892"
+  },
+  "outfit": {
+    "top": {
+      "style": "hoodie",
+      "color": "#14B8A6"
+    },
+    "bottom": {
+      "style": "shorts",
+      "color": "#C8A26B",
+      "shoes": "#E11D48",
+      "sole": "#FFFFFF"
+    }
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [
+    10376960504,
+    95848089772705,
+    82104552249669
+  ]
+}

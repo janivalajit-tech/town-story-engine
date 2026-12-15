@@ -1,0 +1,915 @@
+{
+ "cast": {
+  "gus": "gus",
+  "dad": "dad",
+  "nora": "nora",
+  "teacher": "teacher",
+  "jax": "jax"
+ },
+ "beats": [
+  {
+   "text": "In this town, every lie you tell sinks you into the floor.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0
+    ],
+    "jax": [
+     6.5,
+     -1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 2.6,
+     "slam": true,
+     "at": 0,
+     "dur": 0.3
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 1.6,
+     "slam": true,
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Tell the truth, and you pop right back out.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     2.6
+    ],
+    "jax": [
+     6.5,
+     -1.5,
+     10,
+     1.6
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "pop",
+     "at": "w5"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Dad said he didn't eat the cookies.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     1.5,
+     0,
+     0
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -2.5
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "item": "cookie",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "dad",
+     "do": "sink",
+     "to": 2.0,
+     "slam": true,
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Now he lives in the floor.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     1.5,
+     0,
+     0,
+     3.6
+    ]
+   },
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -2.5
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w3",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "text": "I'm Gus, the worst liar in town.",
+   "set": "school_front",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "wave",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "gus",
+     "size": "close",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Today, my teacher asked about my homework.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I said my dog ate it.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "not_shown": {
+    "ate": "it is a lie: nobody ate anything"
+   },
+   "turkeys": [
+    {
+     "id": "fakedog",
+     "style": "dog",
+     "at": [
+      6.5,
+      2.0,
+      -40
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 1.2,
+     "slam": true,
+     "at": "w4"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gus",
+      "teacher"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "gus",
+     "size": "close",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I don't have a dog.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0,
+     1.2
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "not_shown": {
+    "dog": "the joke: he has no dog"
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 2.2,
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "My best friend Nora tried to pull me out.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     2.2
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": {
+      "larm.swing": 75,
+      "rarm.swing": 75,
+      "head.nod": 18
+     },
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gus",
+      "nora"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "gus",
+     "size": "close",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "But I kept lying.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     2.2
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 3.0,
+     "slam": true,
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I'm fine!",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     3.0
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 3.6,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I love math!",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 4.3,
+     "slam": true,
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "close",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Only my head was left.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "So I told the truth: I played games all night.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "talk",
+     "at": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gus",
+      "teacher"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "close",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Pop!",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "shock",
+     "at": 0.1
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I shot right out of the floor.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ],
+    "nora": [
+     4.5,
+     0.5,
+     24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "jump",
+     "height": 5,
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "The teacher gave me detention.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "give",
+     "to": "gus",
+     "item": "ticket",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "az": -60.0
+    },
+    {
+     "at": "w3",
+     "on": "gus",
+     "size": "medium",
+     "az": 60.0
+    }
+   ]
+  },
+  {
+   "text": "I said, best day ever.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "gus",
+     "do": "hop",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And sank right back down.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     2.5,
+     0.5,
+     21.0
+    ],
+    "teacher": [
+     -4.5,
+     -1.0,
+     -24.5
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "sink",
+     "to": 4.3,
+     "slam": true,
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gus",
+      "teacher"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "gus",
+     "size": "medium",
+     "az": 10
+    }
+   ]
+  }
+ ]
+}
