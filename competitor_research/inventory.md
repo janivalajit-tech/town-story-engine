@@ -1,6 +1,15 @@
-# Competitor inventory (raw, before video analysis)
+# Competitor inventory
 
-Collected 2026-12-16 from each channel's public Shorts and Videos lists. Shorts view counts are not in this file yet.
+Collected 2026-12-16 from each channel's public Shorts and Videos lists. Shorts view counts could not be collected (see the report).
+
+## Reports
+
+- [REPORT.md](REPORT.md): the full competitor research report (ranking for GUS TOWN, per-channel analysis, patterns, originality check, recommendations)
+- [notes_visual.md](notes_visual.md): per-channel notes from video frames
+- [candidates.json](candidates.json): the 63 Shorts studied, by channel
+- `raw/boards/<channel>.jpg`: frame boards for each channel
+
+## Channels
 
 ## @JTRoStories
 
