@@ -1,0 +1,1434 @@
+{
+ "about": "GUS TOWN story database. One entry per episode (kind=episode) or idea (kind=idea). episode_number is set only when an idea is approved. Run gus_story.py check-all after edits, then gus_story.py library.",
+ "canon": [
+  "Every lie told in GUS TOWN sinks the liar into the floor; telling the truth pops you back out (episode 1).",
+  "Dad lives in the dining-room floor since he lied about eating the cookies (episode 1).",
+  "Gus does not have a dog (episode 1).",
+  "Ms. Pickett (the teacher) gives Gus detention (episode 1)."
+ ],
+ "spark_lists": {
+  "categories": [
+   "Weird town situation",
+   "School comedy",
+   "Family comedy",
+   "Friendship story",
+   "Funny misunderstanding",
+   "Impossible situation",
+   "Unexpected adventure",
+   "Strange invention",
+   "Social experiment",
+   "Emotional comedy",
+   "Mystery & suspense",
+   "Absurd everyday situation"
+  ],
+  "places": [
+   "school front",
+   "school hallway",
+   "cafeteria",
+   "house driveway",
+   "bedroom",
+   "dining room (Dad in the floor)",
+   "park",
+   "playground",
+   "doctor's office",
+   "North Pole",
+   "maze",
+   "plain baseplate"
+  ],
+  "cast": [
+   "Nora",
+   "Jax",
+   "Dad",
+   "Mom",
+   "Ms. Pickett",
+   "a pigeon",
+   "the whole town"
+  ],
+  "kid_moments": [
+   "picked last",
+   "substitute teacher",
+   "last slice of pizza",
+   "Mom's \"we'll see\"",
+   "fire drill during a test",
+   "falling asleep first at a sleepover",
+   "snack stuck in the vending machine",
+   "lost tooth",
+   "class pet's weekend",
+   "school photo",
+   "group project",
+   "waiting for the last bell",
+   "note passed in class",
+   "overdue library book",
+   "lost & found box",
+   "line for the slide"
+  ],
+  "engine_moves": [
+   "sink into the floor",
+   "pop out",
+   "launch into the sky",
+   "fly",
+   "grow wide",
+   "poof into a pigeon",
+   "poof into a turkey",
+   "crowd follows",
+   "crowd copies",
+   "giant creature",
+   "counter ticks",
+   "sign appears",
+   "sparkles"
+  ]
+ },
+ "stories": [
+  {
+   "id": "E01",
+   "kind": "episode",
+   "episode_number": 1,
+   "title": "Liar Liar FLOOR",
+   "category": "Weird town situation",
+   "premise": "In GUS TOWN, every lie you tell sinks you into the floor, and the truth pops you back out. Dad already lives in the floor after lying about the cookies. When Ms. Pickett asks Gus about his homework, Gus lies his way down to his chin before the truth shoots him out.",
+   "opening": "\"In this town, every lie you tell sinks you into the floor.\" Gus slams waist-deep into the school hallway floor.",
+   "conflict": "Gus can't stop lying about his homework and keeps sinking.",
+   "twist": "The only way out is the truth: he played games all night.",
+   "ending": "He pops out, gets detention, says \"best day ever\" and sinks right back down.",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Dad",
+    "Ms. Pickett"
+   ],
+   "major_events": [
+    "Rule shown in the hallway",
+    "Dad sinks after the cookie lie",
+    "Gus's homework lies sink him",
+    "Nora fails to pull him out",
+    "Truth pops him out, detention, sinks again"
+   ],
+   "comedy": [
+    "literal logic",
+    "escalation in threes",
+    "wrong reaction",
+    "callback ending"
+   ],
+   "engine": "has it (rendered)",
+   "similarity_warnings": [
+    "Lie-with-punishment is a crowded premise: Jenitsuu 'In this town, every lie you tell comes true' and 'You can't lie'; TeamDeam 'Every LIE to Your Crush Shrinks You', 'If You Lie You Become An Animal', 'You Can Only Lie 5 Times'; SpokStories 'At 100 Lies There is a MONSTER'; disnats 'Lie Number'. Our mechanic (sinking into the floor, truth pops you out) and the Dad-in-the-floor gag were not seen in any competitor title."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "Premise family is crowded; the floor mechanic and Gus's cast make it distinct. Sell it on the floor image, not on 'lying' (competitor report recommendation 3)."
+   },
+   "status": "low-res preview rendered (bounce/clips/gus_lies/out.mp4); final render not done",
+   "auto_matches": [
+    "0.54 competitor @Ashyyy-: Alive Homework 🖋️ (youtu.be/udLoAysfG6Y) [shared: homework]",
+    "0.49 competitor @Jenitsuu: In this town, every lie you tell comes true #roblox #robloxstory #entertainment (youtu.be/N2JXt2XSwJQ) [shared: lie, tell]",
+    "0.48 competitor @disnats67: Cookie Thief 🍪 (youtu.be/Rdng5lafqXE) [shared: cookie]"
+   ]
+  },
+  {
+   "id": "I01",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Our Town Is Ticklish",
+   "category": "Weird town situation",
+   "premise": "One morning the ground of GUS TOWN becomes ticklish. Every footstep makes the whole town giggle, and every giggle shakes the streets and bounces everyone into the air. Nobody is surprised, except it's Gus's turn to give the class speech across town in one hour, and Gus has never tiptoed in his life.",
+   "opening": "Gus steps off his porch. The street giggles. Cars, pigeons and Dad's head in the window bounce into the air together.",
+   "conflict": "Gus has to cross the whole town to school without making it laugh, and every way he tries (tiptoeing, stilts, crawling) tickles it more.",
+   "twist": "The only thing that stops the giggling is Gus's speech, which is so unfunny that the whole town goes dead quiet.",
+   "ending": "Silence, polite applause, and Gus becomes ticklish instead. Every step he takes home, he giggles himself into the air. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Ms. Pickett",
+    "Dad"
+   ],
+   "major_events": [
+    "The ground giggles and bounces the town",
+    "Gus tries tiptoeing (fails)",
+    "Stilts (worse)",
+    "The speech goes silent",
+    "Gus inherits the tickles"
+   ],
+   "comedy": [
+    "deadpan world",
+    "escalation in threes",
+    "visual gags first",
+    "callback ending"
+   ],
+   "engine": "has it (launch/bounce, crowds, faces); a giggle sign or sparkles",
+   "similarity_warnings": [
+    "Generic 'laugh' title overlap with Ashyyy 'Try Not To Laugh 🤣'. Content unknown; watch if it is a 'don't make X laugh' premise.",
+    "TeamDeam 'He Made Everyone Quiet And Speech less' (making a crowd silent). In ours, the silence is a side effect of a bad speech, one beat only."
+   ],
+   "originality": {
+    "verdict": "PASS (revised)",
+    "reason": "Original 'Our Town Has Hiccups' rejected (see rejected_versions). The new mechanic, a ticklish town, was not found in any competitor title; Ashyyy's laugh Shorts ('Try Not To Laugh', 'Painproof Laugh') are about people laughing, not the town."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.62 competitor @Ashyyy-: Everyone Becomes An Animal! 🙊 (youtu.be/r_xcYFrv72M) [shared: become, everyone]",
+    "0.57 competitor @TeamDeam: He Made Everyone Quiet And Speech less #roblox #robloxstory #usa (youtu.be/EGuUy1m-pp0) [shared: everyone, quiet, speech]",
+    "0.52 competitor @AuraaRobloxx: Everyone Becomes SPIDER-MAN At 10… Except HIM 🕷😭 (youtu.be/u09aaMgkRAQ) [shared: become, everyone, except]",
+    "0.49 competitor @TeamDeam: The Thing You Love Most Becomes Your Sword... #roblox #robloxstory #usa (youtu.be/vy26rzEq5nw) [shared: become, thing]",
+    "0.48 competitor @Ashyyy-: Dead Signal 📻 (youtu.be/qiBDEACHxIk) [shared: dead]",
+    "0.45 competitor @TeamDeam: Everyone has a cloud power, except me... #roblox #robloxstory #usa (youtu.be/wO5ehlAUWss) [shared: everyone, except]"
+   ],
+   "rejected_versions": [
+    {
+     "title": "Our Town Has Hiccups",
+     "premise": "One morning the whole town gets the hiccups: the ground itself. Every hiccup bounces everything and everyone a few feet into the air, every 10 seconds. Nobody is surprised, except it's Gus's turn to give the class speech today. He decides to cure the town's hiccups himself with every cure he knows: scaring it, giving it water, making it hold its breath.",
+     "reason": "Core idea (hiccups) matches Ashyyy's Short 'Hiccup Nightmare 🥱' (youtu.be/-2dNCD_Klww). Ashyyy is our closest competitor, so the overlap is not acceptable even though its content could not be checked."
+    }
+   ]
+  },
+  {
+   "id": "I02",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Mayor of Lost & Found",
+   "category": "Weird town situation",
+   "premise": "GUS TOWN has one old law: whoever is holding the Lost & Found box at noon is mayor until midnight. Gus picks it up by accident looking for his other sneaker and becomes mayor. His first laws are pure Gus: recess is all day, the cafeteria serves only pizza, pigeons can vote.",
+   "opening": "The clock hits 12, a giant MAYOR sash drops over Gus's hoodie, and the whole town bows to a kid holding a box of socks.",
+   "conflict": "Jax wants the box, and everyone has suddenly lost something important and wants it back from the box.",
+   "twist": "The real mayor has been inside the Lost & Found box the whole time: he lost himself years ago.",
+   "ending": "The real mayor's first law: detention for whoever was mayor today. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Nora",
+    "Ms. Pickett"
+   ],
+   "major_events": [
+    "Gus becomes mayor at noon",
+    "Silly laws: crowds follow",
+    "Jax tries to steal the box",
+    "The real mayor climbs out of the box",
+    "Detention law"
+   ],
+   "comedy": [
+    "literal logic",
+    "commitment",
+    "deadpan world"
+   ],
+   "engine": "has it (crowd follows, signs); needs build: sash prop (deliberately not a crown: a crown is Ashyyy's hero's signature)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No competitor title about a found-object mayor. Ashyyy 'The Law' is a one-word title overlap only."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: The Law 👩‍⚖️ (youtu.be/_UNRicgT1zk) [shared: law]",
+    "0.54 competitor @TeamDeam: They Had No Real Friends Before They Met Each others #roblox #robloxstory (youtu.be/4bIzdDauIQs) [shared: other, real]",
+    "0.40 competitor @TeamDeam: It Was The First Time Everyone Laughed At The School Bully #roblox #robloxstory (youtu.be/CzMKTHmC87E) [shared: first, time]",
+    "0.37 competitor @micaroblox22: TEXT To Speech Emoji Groupchat Conversations | I Found Out A Pick-Me Girl Was Using Me🤫 (youtu.be/lYqYaI6yFM0) [shared: found, pick]"
+   ]
+  },
+  {
+   "id": "I03",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Pigeons Read Your Mail",
+   "category": "Weird town situation",
+   "premise": "In GUS TOWN the mail is delivered by pigeons, and pigeons read every letter out loud to the whole street. Gus has to send Nora an apology note after breaking her science project, without the whole town hearing how sorry he is.",
+   "opening": "A pigeon lands on Dad's head (in the floor) and loudly reads: \"Dear Dad, your teeth are yellow. Love, the dentist.\"",
+   "conflict": "Every way Gus tries to send the note secretly ends up read aloud to more people.",
+   "twist": "Gus finally delivers it himself, and has to read it out loud to Nora, which is the one thing he was avoiding.",
+   "ending": "Nora forgives him. A pigeon reads her reply to the whole town: \"Gus cried.\" \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Dad",
+    "Jax"
+   ],
+   "major_events": [
+    "Pigeons read mail aloud",
+    "Gus hides the note in a sandwich (read anyway)",
+    "Gus disguises himself as a pigeon (poof)",
+    "Gus reads it himself",
+    "Reply read to the town"
+   ],
+   "comedy": [
+    "deadpan world",
+    "escalation in threes",
+    "emotional underneath"
+   ],
+   "engine": "has it (pigeon poof, crowds, faces)",
+   "similarity_warnings": [
+    "Ashyyy 'Snail Post 🐌' is also an animal-mail premise. Content unknown. Renamed from 'Pigeon Post' to avoid the title echo."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "The core joke is privacy (letters read aloud), not delivery speed."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": []
+  },
+  {
+   "id": "I04",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "My Substitute Is My Dad",
+   "category": "School comedy",
+   "premise": "Ms. Pickett is sick, and the only substitute available is Dad, who still lives in the floor. So the school installs his dining-room floor tile in Gus's classroom. Gus must survive a whole day with his dad teaching from the floor, without anyone finding out it's his dad.",
+   "opening": "Gus walks into class. Dad's head pops up from the floor at the front: \"Good morning, class!\"",
+   "conflict": "Gus pretends not to know him; Dad keeps calling him \"buddy\".",
+   "twist": "Dad turns out to be the best teacher ever, the class adores him, and now Gus is the uncool one.",
+   "ending": "Dad's last act as teacher: he gives Gus detention, \"because Ms. Pickett said to\". \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Jax",
+    "Nora"
+   ],
+   "major_events": [
+    "Dad's floor tile arrives in class",
+    "Gus hides his identity (fails)",
+    "Dad wins the class over",
+    "Gus jealous of his own dad",
+    "Dad gives detention"
+   ],
+   "comedy": [
+    "deadpan world",
+    "wrong reaction",
+    "continuity gag (Dad in the floor)"
+   ],
+   "engine": "has it (school, sink/pop, faces)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No substitute-parent premise found; Dad-in-the-floor is our own canon."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.53 competitor @Jenitsuu: In This Town, You Must Never Blink at 3 AM #roblox #story (youtu.be/rTjbm30UuFU) [shared: must]",
+    "0.37 competitor @AuraaRobloxx: The Unluckiest Kid SAVED His Whole CLASS 🥺🎢 (youtu.be/dY0F3hNu22c) [shared: class, whole]",
+    "0.36 competitor @AuraaRobloxx: Her Ugly SWEATER Saved The Whole CLASS 😱 (youtu.be/5PlqL5T4G3U) [shared: class, whole]",
+    "0.35 competitor @AuraaRobloxx: His Yellow RAINCOAT SAVED The Whole Class (youtu.be/IMsatGnfcnw) [shared: class, whole]",
+    "0.34 competitor @TeamDeam: The Teacher Banned Talking In Class For Weeks #roblox #robloxstory #usa (youtu.be/PxKY--CCwAA) [shared: class, teacher]"
+   ]
+  },
+  {
+   "id": "I05",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Fire Drill That Never Ended",
+   "category": "School comedy",
+   "premise": "The fire drill bell gets stuck ringing, so the whole school stays lined up outside: for hours, then days. Gus loves it (no test), Nora hates it (her test). The school front turns into a campsite, a cafeteria and a town.",
+   "opening": "\"RING.\" The whole school files out. Cut to: still standing there. Night. Day three: tents.",
+   "conflict": "Gus secretly wants the drill to last forever; Nora wants it fixed; Ms. Pickett wants a single straight line.",
+   "twist": "Gus finds out why it's stuck: his own lunch is jammed in the bell, from day one.",
+   "ending": "He pulls the sandwich out, the bell stops, and the test happens right there on the grass. He fails. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Ms. Pickett",
+    "Jax"
+   ],
+   "major_events": [
+    "Drill starts",
+    "Days pass outside",
+    "Camp life gags",
+    "Gus discovers the sandwich",
+    "Test on the grass"
+   ],
+   "comedy": [
+    "escalation",
+    "deadpan world",
+    "self-inflicted problem"
+   ],
+   "engine": "has it (school front, crowds, a counter for days); needs build: tents (or skip them)",
+   "similarity_warnings": [
+    "SpokStories 'The Bell'. Weak title overlap, content unknown."
+   ],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No stuck-fire-drill premise found. SpokStories 'The Bell 🔔' is a horror channel one-word title; content unknown."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @SpokStories: The Bell 🔔 (youtu.be/P98oQf09XWM) [shared: bell]",
+    "0.51 competitor @fluppzzyy: HATE SWAP (youtu.be/Q9WOeiAuXvk) [shared: hate]",
+    "0.50 competitor @robokenn: Why Did The Prettiest Girl Hate Me? Roblox Love Story (youtu.be/R5DySesiM8Q) [shared: hate, love]",
+    "0.37 competitor @TeamDeam: My Clone Was Standing Outside My Own House... #roblox #robloxstory #usa (youtu.be/Gofa0zkgpK4) [shared: outside, own]"
+   ]
+  },
+  {
+   "id": "I06",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Vote for My Dog",
+   "category": "School comedy",
+   "premise": "Gus's class is voting for a class pet, and Gus enters his dog. He does not have a dog. To win the election, he needs a dog by Friday, so Nora reluctantly agrees to be the dog.",
+   "opening": "Ms. Pickett: \"Pet candidates?\" Gus: \"My dog!\" Cut to Gus's empty bedroom with a dog bowl and no dog.",
+   "conflict": "Jax enters a real (very fancy) hamster, and the class wants proof Gus's dog is real.",
+   "twist": "Nora is too good at being a dog: she fetches, does tricks, and the class votes for her.",
+   "ending": "Nora is the class pet for a week and Gus has to feed her. Still no dog. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax",
+    "Ms. Pickett"
+   ],
+   "major_events": [
+    "Gus nominates a dog he doesn't have",
+    "Dog-costume plan",
+    "Jax's hamster rival",
+    "Nora wins",
+    "Gus feeds the class pet Nora"
+   ],
+   "comedy": [
+    "commitment",
+    "continuity gag (no dog)",
+    "wrong reaction"
+   ],
+   "engine": "has it (school, faces, held props); needs build: dog-ears accessory if not bundled",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No class-pet election premise found; uses our own 'no dog' canon."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.48 competitor @Ashyyy-: Good News ✉️ (youtu.be/na3krHscaa8) [shared: good]"
+   ]
+  },
+  {
+   "id": "I07",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Mom Said We'll See",
+   "category": "Family comedy",
+   "premise": "Gus asks Mom if he can stay up for the meteor shower, and she says \"we'll see\". Gus decides to turn \"we'll see\" into a yes by being the perfect son for one day. He takes it too far and ends up doing every chore in the whole town.",
+   "opening": "Mom: \"We'll see.\" A giant 'WE'LL SEE' sign hovers over her head. Gus narrows his eyes.",
+   "conflict": "Each chore creates two new disasters to clean up.",
+   "twist": "Mom already said yes this morning, on a sticky note on his door he never read.",
+   "ending": "Gus finally gets to stay up for the meteors and falls asleep at 7:01. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Mom",
+    "Dad",
+    "Nora"
+   ],
+   "major_events": [
+    "\"We'll see\"",
+    "Chore spree at home",
+    "Chores spread to the whole street",
+    "The sticky note",
+    "Asleep before the meteors"
+   ],
+   "comedy": [
+    "commitment",
+    "escalation in threes",
+    "callback ending"
+   ],
+   "engine": "has it (house, held props, crowds); needs build: night sky with meteors (or simple sparkles)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No 'we'll see' or meteor-shower premise found. TeamDeam's meteor title is a disaster-choice prompt, unrelated."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.49 competitor @TeamDeam: Which Place Would You Stay At If A Meteor Can To Earth? #roblox #robloxstory #usa (youtu.be/-znLBdpAZds) [shared: meteor, stay]"
+   ]
+  },
+  {
+   "id": "I08",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Dad's Lunchbox Notes",
+   "category": "Family comedy",
+   "premise": "Dad (from the floor) writes embarrassing notes in Gus's lunchbox every day, like \"Have a great day, Gussy-Bear!\". Today it's picture day at lunch, so Gus swaps lunchboxes with Jax to escape it.",
+   "opening": "Gus opens his lunchbox in the cafeteria. A note springs out on a spring: \"I LOVE YOU GUSSY-BEAR!\"",
+   "conflict": "Gus has to keep the swap a secret while the whole cafeteria watches Jax open his lunch.",
+   "twist": "Jax reads the note and loves it: nobody has ever written him a note.",
+   "ending": "Jax shows up at Gus's house asking Dad to make his lunch every day. Dad now writes two notes. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Jax",
+    "Nora"
+   ],
+   "major_events": [
+    "Embarrassing notes",
+    "Lunchbox swap",
+    "Jax reads the note (everyone laughs; Jax smiles)",
+    "Jax adopts Dad",
+    "Two notes"
+   ],
+   "comedy": [
+    "emotional underneath",
+    "wrong reaction",
+    "Jax secretly wants friendship (bible)"
+   ],
+   "engine": "has it (cafeteria, held props, faces)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No lunchbox-note premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.46 competitor @Ashyyy-: Vanishing Bear 🐻 (youtu.be/wMaGSqOr1FQ) [shared: bear]"
+   ]
+  },
+  {
+   "id": "I09",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Nora Is Moving Away",
+   "category": "Friendship story",
+   "premise": "Nora tells Gus she's moving away on Saturday. Gus goes through every stage of grief in one afternoon: a goodbye montage, a friendship scrapbook and a dramatic speech in the rain. Then on Saturday he finds out she's moving three houses down the street.",
+   "opening": "Nora: \"I'm moving.\" Gus's face: shock. A falling-to-his-knees close-up in the rain.",
+   "conflict": "Gus tries everything to make her stay: chaining himself to her moving box, hiding in it.",
+   "twist": "He hid in the box, got carried into the truck, and moved with her furniture three houses down.",
+   "ending": "Nora's new house is right next to Jax's. Now Gus sees Jax every day too. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax",
+    "Mom"
+   ],
+   "major_events": [
+    "The news",
+    "Grief montage",
+    "Gus hides in a moving box",
+    "Truck drives 10 seconds",
+    "Jax is the new neighbour"
+   ],
+   "comedy": [
+    "wrong reaction",
+    "emotional underneath",
+    "commitment"
+   ],
+   "engine": "has it (driveway, faces, boxes); needs build: moving truck (or just boxes carried)",
+   "similarity_warnings": [
+    "Ashyyy 'Goodbye 👋' and 'Moving Toy 🧸'. Weak title overlaps, content unknown."
+   ],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No 'moving three houses down' premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Goodbye 👋 (youtu.be/MENJZCDKC-U) [shared: goodbye]",
+    "0.66 competitor @disnats67: My House Goes Wrong 📸 (youtu.be/e6c43MpOwRY) [shared: goes, house]",
+    "0.52 competitor @Ashyyy-: Moving Toy 🧸 (youtu.be/vmLA3DtxgII) [shared: moving]",
+    "0.46 competitor @Ashyyy-: Saturday Duo 🚗 (youtu.be/5SH5Fk4ymwY) [shared: saturday]"
+   ]
+  },
+  {
+   "id": "I10",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Best Friend Contract",
+   "category": "Friendship story",
+   "premise": "After a fight over the top bunk at a sleepover, Gus and Nora sign a Best Friend Contract so it never happens again. It starts with 1 rule and ends with 212: share every fry, laugh at every joke, never be first to the slide. Following the contract becomes impossible.",
+   "opening": "A scroll unrolls down the school hallway, past lockers, out the door. \"Rule 147: no blinking first during staring contests.\"",
+   "conflict": "Breaking any rule means the friendship is over (by contract), and Jax is the lawyer making sure they break one.",
+   "twist": "They find the last line of the contract, the one nobody wrote: \"Rule 0: ignore all rules.\" It's in Nora's handwriting.",
+   "ending": "They tear it up, then sign a new one with one rule: \"Gus gets the top bunk.\" Nora signs it, then climbs into the top bunk. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax"
+   ],
+   "major_events": [
+    "The top-bunk fight",
+    "Contract grows",
+    "Living by 212 rules",
+    "Jax the lawyer",
+    "Rule 0"
+   ],
+   "comedy": [
+    "exact numbers",
+    "escalation",
+    "callback ending"
+   ],
+   "engine": "has it (school, held props, signs); needs build: long scroll prop",
+   "similarity_warnings": [
+    "Ashyyy 'Twin Contract 🎯' and 'Double Contract 🎯' also use a contract. Content unknown; our angle (a friendship contract growing to 212 rules) should be checked against them when YouTube access works."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "Trigger changed from 'last fry' to 'top bunk' because Ashyyy has 'Fry Standoff 🍟'."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.50 competitor @Ashyyy-: Twin Contract 🎯 (youtu.be/qUwzlyVBW6Q) [shared: contract]",
+    "0.48 competitor @Ashyyy-: Try Not To Laugh 🤣 (youtu.be/BHIkAIVA4xc) [shared: laugh]",
+    "0.48 competitor @Ashyyy-: Fry Standoff 🍟 (youtu.be/-knwat-7hJU) [shared: fry]",
+    "0.46 competitor @micaroblox22: 💕 I WAS FORCED TO SHARE A BED WITH MY ROBLOX BEST FRIEND?! 🛏️ ROBLOX TEXT TO SPEECH (youtu.be/Dl6IYyniT50) [shared: best, friend, share]",
+    "0.46 competitor @Ashyyy-: Painproof Laugh 🥊 (youtu.be/75ysY1uycqM) [shared: laugh]",
+    "0.46 competitor @Ashyyy-: Double Contract 🎯 (youtu.be/6IWzAIgB6-c) [shared: contract]"
+   ]
+  },
+  {
+   "id": "I11",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Teach Me to Lose",
+   "category": "Friendship story",
+   "premise": "Jax corners Gus behind the school with a secret: he's tired of being perfect at everything and wants Gus, the expert, to teach him how to be bad at things. Gus is honoured. Lessons begin: tripping, missing the ball, forgetting homework.",
+   "opening": "Jax, whispering: \"Teach me… to be like you.\" Gus beams. A 'GUS ACADEMY' sign drops from the sky.",
+   "conflict": "Jax is a fast learner; Gus has never had to be good at anything.",
+   "twist": "Jax becomes the worst kid in school, which makes Gus, by default, the best.",
+   "ending": "Everyone now expects Gus to be perfect. He lasts one minute. He trips, and Jax applauds. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Nora",
+    "Ms. Pickett"
+   ],
+   "major_events": [
+    "Jax's secret",
+    "Lessons in failure",
+    "Jax fails at everything",
+    "Gus is now 'the best'",
+    "Gus can't handle it"
+   ],
+   "comedy": [
+    "reversal",
+    "Jax humbled, not cruel (bible)",
+    "emotional underneath"
+   ],
+   "engine": "has it (school, playground, faces, falls)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No 'teach me to be bad' premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.54 competitor @Ashyyy-: Alive Homework 🖋️ (youtu.be/udLoAysfG6Y) [shared: homework]",
+    "0.49 competitor @TeamDeam: The Thing You Love Most Becomes Your Sword... #roblox #robloxstory #usa (youtu.be/vy26rzEq5nw) [shared: become, thing]"
+   ]
+  },
+  {
+   "id": "I12",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Getting Rid of Gus",
+   "category": "Funny misunderstanding",
+   "premise": "Gus overhears Mom and Dad whispering: \"We're finally getting rid of Gus on Friday. He's old, lumpy and nobody sits on him.\" Gus is sure his family is replacing him. He spends the week becoming the best, least lumpy son alive, and building escape plans just in case.",
+   "opening": "Close-up of Gus's horrified face behind the door: \"…getting rid of Gus on Friday.\"",
+   "conflict": "The harder Gus tries to be un-replaceable, the more he wrecks the house.",
+   "twist": "\"Gus\" is the couch. Dad named the old couch Gus years ago.",
+   "ending": "The new couch arrives: \"Gus 2\". Gus sits on it. It's better than him. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Mom",
+    "Dad",
+    "Nora"
+   ],
+   "major_events": [
+    "Overheard whisper",
+    "Perfect-son week",
+    "Escape plan with Nora",
+    "Couch reveal",
+    "Gus 2 arrives"
+   ],
+   "comedy": [
+    "misheard words",
+    "commitment",
+    "callback ending"
+   ],
+   "engine": "has it (house, faces, held props); needs build: couch prop if not bundled",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No 'overheard name is the couch' premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": []
+  },
+  {
+   "id": "I13",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Gus Goes Viral",
+   "category": "Funny misunderstanding",
+   "premise": "A video of Gus falling off the slide gets a million views overnight. Gus decides he's famous: he signs autographs, hires Nora as his manager and wears sunglasses indoors. The whole town is talking about the video, just not about Gus.",
+   "opening": "Gus's phone: 1,000,000 views. Gus in sunglasses: \"I'm Gus. You know me now.\"",
+   "conflict": "Gus tries to make a second viral video, and every attempt flops.",
+   "twist": "Everyone loves the video for the pigeon in the background doing a perfect dance, not for Gus.",
+   "ending": "The pigeon gets its own show. Gus is its assistant, carrying its tiny water bottle. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax"
+   ],
+   "major_events": [
+    "The fall video",
+    "Fame goes to Gus's head",
+    "Sequel attempts flop",
+    "The pigeon reveal",
+    "Gus the assistant"
+   ],
+   "comedy": [
+    "wrong reaction",
+    "pigeons know (bible)",
+    "deadpan world"
+   ],
+   "engine": "has it (playground, phone prop, pigeon, crowds)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No viral-video-but-it's-the-pigeon premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.58 competitor @Ashyyy-: In This Town, Everyone Wears A Mask.. (Roblox) (youtu.be/GF_-3VGEyh0) [shared: everyone, wear]",
+    "0.56 competitor @TeamDeam: Falling In Love Makes You FLOAT... #roblox #robloxstory #usa (youtu.be/Ph8Qd_UakjY) [shared: falling, love]"
+   ]
+  },
+  {
+   "id": "I14",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Glued to My Bed",
+   "category": "Impossible situation",
+   "premise": "Gus wakes up and his bed is stuck to his back. Not tied: stuck, as if the bed has decided they belong together. He has a whole school day to get through, carrying a full-size bed: breakfast, the hallway, gym class and the class photo.",
+   "opening": "The alarm rings. Gus stands up, and so does the bed, attached to his back like a giant backpack.",
+   "conflict": "Every time Gus sits down anywhere, he lies down and falls asleep, in front of everyone, including Ms. Pickett during a test.",
+   "twist": "The bed isn't stuck by magic: Dad glued it as a joke from the floor, after Gus said he'd \"never leave his bed\" on Saturday.",
+   "ending": "Mom unglues it with one spray. Gus is free. He immediately misses the bed and goes straight back to sleep in it. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Ms. Pickett",
+    "Mom"
+   ],
+   "major_events": [
+    "Wakes up stuck to the bed",
+    "Breakfast with a bed",
+    "School hallway traffic jam",
+    "Falls asleep in the test",
+    "The glue reveal"
+   ],
+   "comedy": [
+    "visual gags first",
+    "literal logic",
+    "continuity gag (Dad in the floor)"
+   ],
+   "engine": "has it (sleep pose, bedroom, school); needs build: bed attached to the character (a held-prop variant)",
+   "similarity_warnings": [
+    "Ashyyy 'In This Town, Only I Am Asleep!' shares the word 'asleep' only; a different premise.",
+    "Ashyyy 'Always Attached 🔗' could be a 'stuck to something' premise. Content unknown; check before scripting. Ashyyy 'Photo Day 📸' shares only a background event."
+   ],
+   "originality": {
+    "verdict": "PASS (replaced)",
+    "reason": "Original 'The Bottomless Pocket' rejected (see rejected_versions). 'Glued to My Bed' was not found in any competitor title."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Photo Day 📸 (youtu.be/_egxAsekfR8) [shared: photo]",
+    "0.60 competitor @Ashyyy-: Breakfast Powers 🧇 (youtu.be/FW_--h7KIEQ) [shared: breakfast]",
+    "0.58 competitor @Ashyyy-: Final Breakfast 🐶 (youtu.be/b98UufA1HOQ) [shared: breakfast]",
+    "0.51 competitor @Ashyyy-: Hallway Run 🏃‍♂️ (youtu.be/O8BDiiZoQJM) [shared: hallway]",
+    "0.46 competitor @Ashyyy-: Saturday Duo 🚗 (youtu.be/5SH5Fk4ymwY) [shared: saturday]",
+    "0.40 competitor @SpokStories: They Made Me D-Class Because I'm Too Lucky (Full Story) (youtu.be/OhWn1X_7n_8) [shared: class, full]"
+   ],
+   "rejected_versions": [
+    {
+     "title": "The Bottomless Pocket",
+     "premise": "Gus's new hoodie has a pocket with no bottom. Anything goes in: a sandwich, a bike, a bench, Jax's backpack. Gus can pull anything back out too, just not always what he asked for.",
+     "reason": "Core idea (a bottomless container) matches Ashyyy's Short 'Bottomless Backpack 🎒' (youtu.be/3sSGHJEELOg). Swapping backpack for pocket would only change the object, which the originality rules forbid."
+    }
+   ]
+  },
+  {
+   "id": "I15",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Sneakers That Won't Stop",
+   "category": "Impossible situation",
+   "premise": "Gus's new red sneakers won't stop running. As soon as he puts them on, they take off on their own: out the door, through the park, across the school and around town, with Gus attached. He can't take them off, because his laces are knotted from running.",
+   "opening": "Gus ties his new sneakers. His feet blur. The front door slams. He's gone. Mom, holding his lunch: \"…Bye?\"",
+   "conflict": "It's class photo day, and Gus has to be standing still in the photo in 10 minutes.",
+   "twist": "The sneakers are running back to the shoe store to return themselves, because Gus never cleans them.",
+   "ending": "The store takes them back. Gus gets the only shoes left: fluffy bunny slippers, which he wears in the class photo. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Mom",
+    "Nora",
+    "Jax"
+   ],
+   "major_events": [
+    "Sneakers take off",
+    "Run through the park",
+    "Run through school (crowd dives aside)",
+    "The shoe store",
+    "Bunny slippers in the photo"
+   ],
+   "comedy": [
+    "visual gags first",
+    "escalation",
+    "callback ending"
+   ],
+   "engine": "has it (walk/run cycles, crowds, places); needs build: shoe-store set (or use the school front)",
+   "similarity_warnings": [
+    "Ashyyy 'Shoes Decide 👟'. Weak title overlap, content unknown.",
+    "Ashyyy 'Always Attached 🔗' (word overlap from 'Gus attached'). Content unknown. Ashyyy 'Photo Day 📸' shares only a background event."
+   ],
+   "originality": {
+    "verdict": "PASS (replaced)",
+    "reason": "Original 'Ceiling Gus' rejected (see rejected_versions). Self-running sneakers were not found in any competitor title."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Always Attached 🔗 (youtu.be/95VbtUPpLPg) [shared: attached]",
+    "0.57 competitor @Ashyyy-: Shoes Decide 👟 (youtu.be/bO-_h4hHafs) [shared: shoe]",
+    "0.48 competitor @Ashyyy-: Clean Plate 🍽️ (youtu.be/l3S1WuZbnsY) [shared: clean]",
+    "0.39 competitor @TeamDeam: In This Town, You Can't Stop DANCING When Your Crush Walks By... #roblox #robloxstory #usa (youtu.be/J1ydGpNnJ70) [shared: can't, stop]"
+   ],
+   "rejected_versions": [
+    {
+     "title": "Ceiling Gus",
+     "premise": "Gus wakes up standing on his bedroom ceiling. For him alone, down is up. He has to get through a normal school day upside down: breakfast, the bus, the class presentation he's giving today.",
+     "reason": "Core idea (a kid living upside down) matches Ashyyy's Short 'Upside Down 👇' (youtu.be/Se480K053W4)."
+    }
+   ]
+  },
+  {
+   "id": "I16",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Longest Minute",
+   "category": "Impossible situation",
+   "premise": "It's the last minute before summer break, and the classroom clock stops at 2:59. The minute won't end. The whole class lives through it: one hour, then a whole day. Everyone grows bored and hungry inside the same 60 seconds. Gus decides to push time forward himself.",
+   "opening": "The clock: 2:59. Every kid stares at it, frozen. Cut: still 2:59. Cut: still 2:59, kids now lying on the floor.",
+   "conflict": "Every trick to end the minute (pushing the hand, blowing on it, staring it down) fails.",
+   "twist": "Ms. Pickett has been holding the clock's minute hand from the back to finish her lesson.",
+   "ending": "Gus finally makes her laugh, she lets go, summer starts, and it rains for three months. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Ms. Pickett",
+    "Jax"
+   ],
+   "major_events": [
+    "2:59",
+    "Time stretches (gags)",
+    "Gus's attempts",
+    "The teacher's secret",
+    "Rainy summer"
+   ],
+   "comedy": [
+    "exact numbers",
+    "escalation",
+    "deadpan world"
+   ],
+   "engine": "has it (school, counter/clock sign, faces); rain is a needs-build effect (or skip)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No stuck-last-minute premise found. Ashyyy 'Im Bored' shares a word only."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Im Bored 🥱 (youtu.be/80rm5AyiNi8) [shared: bored]",
+    "0.50 competitor @TeamDeam: Your First Letter Decides Where You Live... #roblox #robloxstory #usa (youtu.be/K_IV3r6qVPo) [shared: decide, live]",
+    "0.37 competitor @TeamDeam: In This Town Everyone Had To Spin Around Every 30 Seconds... #roblox #robloxstory #usa (youtu.be/9pINxpceXwY) [shared: everyone, second]",
+    "0.37 competitor @AuraaRobloxx: The Unluckiest Kid SAVED His Whole CLASS 🥺🎢 (youtu.be/dY0F3hNu22c) [shared: class, whole]",
+    "0.37 competitor @AuraaRobloxx: His Ugly Treehouse SAVED Him At The Last SECOND 😱 (youtu.be/SaN_Qt9YBPM) [shared: last, second]",
+    "0.36 competitor @Jenitsuu: In This Town, Everyone Has a Power Rank From F to S… But My Rank Breaks the System #roblox #story (youtu.be/f22T23fPXdU) [shared: break, everyone]"
+   ]
+  },
+  {
+   "id": "I17",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Runaway Lunch Tray",
+   "category": "Unexpected adventure",
+   "premise": "Gus's lunch tray slides off the table, out of the cafeteria, down the hallway, out of school, and keeps going. It's pizza day, and it's the last slice. Gus chases it across the town, the park, the maze, and all the way to the North Pole.",
+   "opening": "The tray slides. Gus dives. Misses. The tray zips out the door like a sled.",
+   "conflict": "Jax is chasing the same slice.",
+   "twist": "At the North Pole, the lunch lady is waiting. She was Santa's lunch lady all along, and the tray was going home.",
+   "ending": "She gives Gus the slice. It's frozen solid. He licks it like a popsicle. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Nora"
+   ],
+   "major_events": [
+    "Tray escapes",
+    "Chase through town",
+    "Maze shortcut",
+    "North Pole",
+    "Frozen pizza"
+   ],
+   "comedy": [
+    "commitment",
+    "escalation",
+    "visual gags first"
+   ],
+   "engine": "has it (cafeteria, maze, North Pole, held props)",
+   "similarity_warnings": [
+    "Ashyyy 'Endless Maze 🌽'. The maze is only one stop in our chase."
+   ],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No runaway-lunch-tray premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.51 competitor @Ashyyy-: Hallway Run 🏃‍♂️ (youtu.be/O8BDiiZoQJM) [shared: hallway]",
+    "0.46 competitor @Ashyyy-: Endless Maze 🌽 (youtu.be/Qp-M8wZytwM) [shared: maze]"
+   ]
+  },
+  {
+   "id": "I18",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Maze Behind the Fridge",
+   "category": "Unexpected adventure",
+   "premise": "Looking for a midnight snack, Gus pulls the fridge away from the wall and finds a door. Behind it is a maze where every lost thing in the house ends up: TV remotes, Mom's keys from 2009, every pen ever.",
+   "opening": "Gus slides the fridge. A tiny door. A sign: 'LOST THINGS ONLY'.",
+   "conflict": "The maze keeps changing, and Gus has until breakfast to get out before Mom notices.",
+   "twist": "In the centre is a secret snack stash, labelled 'DAD'. Dad has been sneaking down here from the floor for years.",
+   "ending": "Gus makes the stash his secret bedroom. Mom finds him at breakfast eating Dad's chips. Dad sinks a little lower. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Mom"
+   ],
+   "major_events": [
+    "Midnight snack",
+    "The door",
+    "Lost things in the maze",
+    "Dad's stash",
+    "Caught at breakfast"
+   ],
+   "comedy": [
+    "deadpan world",
+    "continuity gag (Dad)",
+    "callback ending"
+   ],
+   "engine": "has it (dining room, maze, held props)",
+   "similarity_warnings": [
+    "disnats 'Fridge Monster 🧊' (fridge) and Ashyyy 'Sock Village 🧦' (lost socks). Socks were removed from our premise; keep the fridge as a door only, never a monster."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "The lost-things maze leading to Dad's stash was not found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.58 competitor @disnats67: Fridge Monster 🧊 (youtu.be/GeQ0xNNQVZE) [shared: fridge]",
+    "0.56 competitor @Ashyyy-: Red Pen! ✏️ (youtu.be/RIKXkJD1sQM) [shared: pen]",
+    "0.46 competitor @Ashyyy-: Endless Maze 🌽 (youtu.be/Qp-M8wZytwM) [shared: maze]",
+    "0.40 competitor @AuraaRobloxx: His Stray CAT Saved Him From The Thing In The WALLS 😱 (youtu.be/vSx0R-4eMKg) [shared: thing, wall]"
+   ]
+  },
+  {
+   "id": "I19",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Dad's Library Book",
+   "category": "Unexpected adventure",
+   "premise": "Gus finds a library book Dad borrowed 31 years ago. The late fee is now bigger than the town's budget. Dad can't leave the floor, so Gus has to return it across town before the library's 5 o'clock closing.",
+   "opening": "A dusty book falls from the shelf. A stamp: 'DUE: 31 YEARS AGO'. A counter of the late fee spins.",
+   "conflict": "Every shortcut makes him later, and the counter keeps going up.",
+   "twist": "The librarian is Dad's childhood rival. She kept the library open 31 years just to collect this fee.",
+   "ending": "The fee is waived if Gus works at the library for a summer. He loves it. He reads 1 book. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Nora"
+   ],
+   "major_events": [
+    "Old book found",
+    "Fee counter",
+    "Race across town",
+    "Librarian rival",
+    "Summer job"
+   ],
+   "comedy": [
+    "exact numbers",
+    "escalation",
+    "deadpan world"
+   ],
+   "engine": "has it (counter sign, held props, town); needs build: library set (or use the school front)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No overdue-library-book quest found. MikooYT 'The Locked Library' shares a place only."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.58 competitor @Ashyyy-: Borrowed Name 🏷️ (youtu.be/Mt18mKnE2Qc) [shared: borrowed]",
+    "0.56 competitor @Ashyyy-: Borrowed Words 💬 (youtu.be/ra1RugZGsdM) [shared: borrowed]",
+    "0.55 competitor @MikoWorldStories: The Locked Library 🔒 (youtu.be/5CHm08om2KQ) [shared: library]",
+    "0.53 competitor @Ashyyy-: Promise Kept 🚲 (youtu.be/_HJR2vqnshU) [shared: kept]",
+    "0.51 competitor @Ashyyy-: Late Reflection 🪞 (youtu.be/Y2tfhybMvfw) [shared: late]",
+    "0.46 competitor @Ashyyy-: Late Ferry ⛴️ (youtu.be/MGVsnpJTwAk) [shared: late]"
+   ]
+  },
+  {
+   "id": "I20",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Hug-o-Matic",
+   "category": "Strange invention",
+   "premise": "Nora builds the Hug-o-Matic, a robot that hugs anyone who looks sad. Gus helps by turning it up to maximum. Now it hugs everyone, everywhere, and nobody can get free.",
+   "opening": "The robot spots Jax frowning, rolls over and squeezes him. Jax: \"…Help.\"",
+   "conflict": "The whole school ends up in one giant hug pile, and Gus is the only one still free.",
+   "twist": "The robot isn't broken: it's the saddest one in town, because nobody ever hugs it back.",
+   "ending": "Gus hugs the robot. It's so happy it squeezes him into his own cap. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax"
+   ],
+   "major_events": [
+    "Invention unveiled",
+    "Gus turns it up",
+    "Hug pile grows",
+    "Robot's sadness",
+    "Gus hugs it"
+   ],
+   "comedy": [
+    "escalation",
+    "emotional underneath",
+    "wrong reaction"
+   ],
+   "engine": "has it (crowd, hugs, faces); needs build: robot character (or a costume)",
+   "similarity_warnings": [
+    "Robokenn 'Not Everyone Gets One More Hug'. A word overlap; different premise."
+   ],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "Robokenn 'Not Everyone Gets One More Hug' is an emotional story; ours is an invention comedy."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @robokenn: Not Everyone Gets One More Hug 😭🙏  #roblox #rblx #relatable (youtu.be/THhH004S1E8) [shared: everyone, hug]",
+    "0.59 competitor @Ashyyy-: Sad Times 😔 (youtu.be/54BG1ifNIzE) [shared: sad]",
+    "0.49 competitor @SpokStories: Nobody is Allowed to LOOK at SCP-096! 😱 #roblox #rblx #robloxstory #robloxanimation (youtu.be/i3j3pz9actQ) [shared: look, nobody]"
+   ]
+  },
+  {
+   "id": "I21",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Alarm That Chases You",
+   "category": "Strange invention",
+   "premise": "Gus keeps oversleeping, so Nora builds him an alarm clock with legs that chases you until you're awake. Gus wakes up, then goes back to sleep. Now an angry clock is chasing him across town.",
+   "opening": "\"BEEP BEEP.\" A clock with sneakers kicks Gus out of bed.",
+   "conflict": "The clock won't stop until Gus is truly awake, and Gus is never truly awake.",
+   "twist": "The clock finally finds someone who is even sleepier: Dad, napping in the floor. It chases Dad, and Dad climbs out of the floor to run.",
+   "ending": "Dad is out of the floor for 10 seconds, the longest in years, then dives back in. The clock goes back to Gus. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Dad",
+    "Mom"
+   ],
+   "major_events": [
+    "The clock",
+    "Chase through the house",
+    "Chase through town",
+    "Dad gets chased",
+    "Back to Gus"
+   ],
+   "comedy": [
+    "visual gags first",
+    "continuity gag (Dad)",
+    "callback ending"
+   ],
+   "engine": "has it (chase, pop, faces); needs build: clock character with legs",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No running-alarm-clock premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.53 competitor @Ashyyy-: Sleeping Angry 😡 (youtu.be/LUIwKhE0em4) [shared: angry]",
+    "0.44 competitor @robokenn: Why Does My Best Friend Keep Hitting Me In My Sleep?  Roblox Story (youtu.be/Jyvzf0K6edg) [shared: keep, sleep]"
+   ]
+  },
+  {
+   "id": "I22",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Pudding Volcano",
+   "category": "Strange invention",
+   "premise": "For the science fair, Jax builds a perfect robot arm. Gus builds a volcano, filled with chocolate pudding because the baking soda ran out. Gus adds one more spoon of 'secret ingredient', and the pudding erupts and floods the gym.",
+   "opening": "A tiny paper volcano rumbles. Gus: \"I'm Gus. This is science.\" Then: BOOM, brown wave.",
+   "conflict": "The pudding keeps rising, and the judges are coming.",
+   "twist": "The judges love pudding. Jax's robot arm is stuck in pudding, eating it.",
+   "ending": "Gus wins 'Best Snack' (not science). The ribbon is made of pudding. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Nora",
+    "Ms. Pickett"
+   ],
+   "major_events": [
+    "Science fair",
+    "Pudding swap",
+    "Eruption",
+    "Flooded gym",
+    "Best Snack"
+   ],
+   "comedy": [
+    "escalation",
+    "visual gags first",
+    "reversal"
+   ],
+   "engine": "needs build: pudding flood effect (a rising brown floor plane); rest has it",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No pudding-volcano premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.46 competitor @Ashyyy-: Exam Flood 🌧️ (youtu.be/sNyjAdhWey0) [shared: flood]"
+   ]
+  },
+  {
+   "id": "I23",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Silent Gus Experiment",
+   "category": "Social experiment",
+   "premise": "Jax bets Gus he can't stay quiet for one whole day. Gus takes the bet. Not one word. The town has never seen Gus quiet, and it panics.",
+   "opening": "Gus zips his lips. A counter starts: 'GUS SILENT: 00:01'. A pigeon falls off a roof in shock.",
+   "conflict": "Everyone thinks Gus is sick: Mom calls the doctor, Nora makes a 'FIND GUS'S VOICE' poster, and Jax tries everything to make him talk.",
+   "twist": "Gus wins the bet, but the prize Jax promised was 'Jax will say one nice thing', so Jax says it, and Gus is too shocked to talk anyway.",
+   "ending": "At midnight Gus opens his mouth for his first word in a day: \"Best day ever.\" Then he can't stop talking for a week.",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Mom",
+    "Nora"
+   ],
+   "major_events": [
+    "The bet",
+    "Silent day gags",
+    "Town panics (doctor's office)",
+    "Jax tries to break him",
+    "First word"
+   ],
+   "comedy": [
+    "deadpan world",
+    "exact numbers",
+    "callback ending"
+   ],
+   "engine": "has it (doctor's office, counter sign, crowds)",
+   "similarity_warnings": [
+    "Word-limit premises exist: TeamDeam 'In This Town You Only Had 10000 Words', Flupzzy 'In This World, You Only Get 100,000 Words', disnats 'Your pet could only say ONE word'. Keep it a bet with Jax, never a town rule about words."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "A voluntary silence bet is different from the word-limit rules."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Seen 👀 (youtu.be/CLZqIOehjYA) [shared: seen]",
+    "0.67 competitor @disnats67: Your pet could only say ONE word 🐶 (youtu.be/Z21D2iAPs8g) [shared: say, word]",
+    "0.59 competitor @disnats67: You Can't Say GTA 🎮 (youtu.be/x0tfPzi6Hs0) [shared: can't, say]"
+   ]
+  },
+  {
+   "id": "I24",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Compliment Chain",
+   "category": "Social experiment",
+   "premise": "Gus compliments the bus driver's hat. The bus driver compliments a mailman, the mailman compliments a pigeon, and the chain spreads across the whole town. By noon everyone is so nice it gets weird.",
+   "opening": "Gus: \"Nice hat.\" A sparkle jumps from him to the bus driver, then to the next person, then across the town map.",
+   "conflict": "The chain has to reach the meanest person in town to finish: Jax.",
+   "twist": "Jax has never received a compliment and doesn't know what to do. The chain stops, and the whole town waits.",
+   "ending": "Jax finally says to Gus: \"Nice… cap.\" Gus faints. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Nora"
+   ],
+   "major_events": [
+    "First compliment",
+    "Chain spreads (crowd copies)",
+    "Town is too nice",
+    "Chain stops at Jax",
+    "Jax's compliment"
+   ],
+   "comedy": [
+    "escalation",
+    "emotional underneath",
+    "Jax secretly wants friendship (bible)"
+   ],
+   "engine": "has it (crowd copies, sparkles, faces)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No compliment-chain premise found. MikooYT 'The Unbreakable Chain' shares a word only."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.59 competitor @TeamDeam: Which Hat Would You Choose In This World? #roblox #robloxstory #usa (youtu.be/retH2b6oo_Y) [shared: hat]",
+    "0.52 competitor @Ashyyy-: Weird Weather 🌡️ (youtu.be/QrJx7ae6Qnw) [shared: weird]",
+    "0.51 competitor @AuraaRobloxx: He Had NO PHONE… So He SAVED The Whole School Bus 😱 (youtu.be/bmFvcoGg6K0) [shared: bus, whole]",
+    "0.48 competitor @MikoWorldStories: The Unbreakable Chain ⛓️ (youtu.be/3fIf8Z-eh_w) [shared: chain]"
+   ]
+  },
+  {
+   "id": "I25",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Dad's Last Day in the Floor",
+   "category": "Emotional comedy",
+   "premise": "It's Dad's birthday, and Gus wants one thing for him: to get him out of the dining-room floor. Dad only has to tell the truth about the cookies, but he won't. Gus tries everything to make Dad confess.",
+   "opening": "A birthday cake on the dining-room floor, next to Dad's head. One candle. Dad: \"Best birthday ever.\"",
+   "conflict": "Dad refuses to confess. Every trick fails.",
+   "twist": "Gus ate the cookies. Dad lied for him and has stayed in the floor ever since to cover for him.",
+   "ending": "Gus tells the truth and sinks into the floor next to Dad. They eat the birthday cake down there together. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Dad",
+    "Mom"
+   ],
+   "major_events": [
+    "Birthday plan",
+    "Gus's confession tricks",
+    "Dad stays put",
+    "Gus's truth",
+    "Cake in the floor"
+   ],
+   "comedy": [
+    "emotional underneath",
+    "own continuity (episode 1 rule)",
+    "callback ending"
+   ],
+   "engine": "has it (dining room, sink/pop, cake/cookie props)",
+   "similarity_warnings": [
+    "Lie-with-punishment family (see E01 warnings). Here it is our own canon, not a new lie premise."
+   ],
+   "originality": {
+    "verdict": "PASS (own continuity)",
+    "reason": "Follow-up to our own episode 1 rule. It spends the 'Dad leaves the floor?' event: approve consciously."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.49 competitor @Jenitsuu: In this town, every lie you tell comes true #roblox #robloxstory #entertainment (youtu.be/N2JXt2XSwJQ) [shared: lie, tell]",
+    "0.48 competitor @disnats67: Cookie Thief 🍪 (youtu.be/Rdng5lafqXE) [shared: cookie]"
+   ]
+  },
+  {
+   "id": "I26",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Day Gus Lost His Cap",
+   "category": "Emotional comedy",
+   "premise": "Gus wakes up and his red cap is gone. Without it, nobody in town recognizes him. Mom asks who he is, Nora introduces herself, and Jax is nice to the 'new kid'. Gus has to find his cap, or find out who he is without it.",
+   "opening": "Gus's hand reaches for the cap hook. Empty. His messy hair, uncovered, in close-up.",
+   "conflict": "The longer he goes without it, the more he enjoys being the 'new kid', especially Jax being nice.",
+   "twist": "Nora took it to wash it as a birthday surprise. It's now pink.",
+   "ending": "Gus wears the pink cap proudly. Now the whole town calls him 'Pink Gus'. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax",
+    "Mom"
+   ],
+   "major_events": [
+    "Cap missing",
+    "Nobody knows him",
+    "New-kid life",
+    "Washing-machine reveal",
+    "Pink cap"
+   ],
+   "comedy": [
+    "deadpan world",
+    "emotional underneath",
+    "look change as the episode joke (bible rule 2)"
+   ],
+   "engine": "has it (accessory swap, faces); needs: pink cap variant (recolour)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No lost-signature-item identity premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.56 competitor @Ashyyy-: Car Wash 🚗 (youtu.be/BfMlme6h6N0) [shared: wash]",
+    "0.43 competitor @AuraaRobloxx: The Kid Without A COSTUME SAVED Everyone 🎃 (youtu.be/ekgEZ8Oo3Ls) [shared: kid, without]"
+   ]
+  },
+  {
+   "id": "I27",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Who Stole the Snow Day?",
+   "category": "Mystery & suspense",
+   "premise": "Last night it snowed so much that school is closed. This morning every flake of snow in town is gone. Gus, the self-appointed detective, investigates with Nora as his (smarter) assistant.",
+   "opening": "Gus opens the curtains to a perfectly green lawn. Detective hat on. Magnifying glass up.",
+   "conflict": "Clues point at Jax (he has a snowblower), then at Dad (warm floor), then at the pigeons.",
+   "twist": "Nora took all the snow overnight to build the biggest snowman ever, as a surprise for Gus.",
+   "ending": "Gus climbs it to put his cap on top. The snowman falls on him. Only his glasses stick out. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax",
+    "Dad"
+   ],
+   "major_events": [
+    "Snow vanishes",
+    "Detective Gus",
+    "Three wrong suspects",
+    "The giant snowman",
+    "Snowman falls"
+   ],
+   "comedy": [
+    "commitment",
+    "escalation in threes",
+    "emotional underneath"
+   ],
+   "engine": "has it (North Pole set for the snowman, faces, props); needs build: snowy town (or use the North Pole)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No stolen-snow mystery found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": []
+  },
+  {
+   "id": "I28",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "Something Is in the Attic",
+   "category": "Mystery & suspense",
+   "premise": "Every night there's thumping in the attic, and every morning snacks are missing. Mom blames Dad (he lives in the floor; he can't reach the snacks). Gus and Nora set up a night watch with flashlights and a cardboard trap.",
+   "opening": "Night. A thump above Gus's bed. His flashlight shakes. Something up there sneezes.",
+   "conflict": "Dad is about to be blamed (and sink further) for snacks he didn't eat.",
+   "twist": "It's a stray dog. It's been living in the attic for months, eating the snacks.",
+   "ending": "Mom lets Gus keep it. \"I didn't have a dog. Now I do. Best day ever.\" The dog sinks into the floor: it lied about the snacks.",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Mom",
+    "Dad"
+   ],
+   "major_events": [
+    "Thumps at night",
+    "Snacks missing",
+    "Night watch",
+    "The dog",
+    "Gus gets a dog"
+   ],
+   "comedy": [
+    "mild suspense into a sweet payoff",
+    "continuity gag (no dog)",
+    "own continuity (lie rule)"
+   ],
+   "engine": "has it (bedroom, dog creature, flashlight prop?, sink)",
+   "similarity_warnings": [
+    "disnats 'The Dollhouse In Our Attic 🏠' (attic). Keep the tone warm, not horror. Spends the 'Gus gets a dog' event: approve consciously."
+   ],
+   "originality": {
+    "verdict": "PASS with warning",
+    "reason": "The stray dog in the attic was not found as a premise."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "1.00 competitor @Ashyyy-: Missing Floor 🏢 (youtu.be/MtoLr4dxP7A) [shared: floor, missing]",
+    "1.00 competitor @Ashyyy-: Blame 😔 (youtu.be/iugg582Lh98) [shared: blame]",
+    "0.48 competitor @disnats67: The Dollhouse In Our Attic 🏠 (youtu.be/NwcgF9p-wOc) [shared: attic]",
+    "0.48 competitor @Ashyyy-: Anniversary Trap 🎁 (youtu.be/hp4rVXfBnT0) [shared: trap]",
+    "0.35 competitor @AuraaRobloxx: Every Morning, Something RACED Our School Bus… And It Was WINNING 😱 (youtu.be/KRCdQJAxrQc) [shared: morning, something]"
+   ]
+  },
+  {
+   "id": "I29",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Line to Nowhere",
+   "category": "Absurd everyday situation",
+   "premise": "Gus sees a short line and joins it, without knowing what it's for. More people join behind him. Then more. The line goes across town, around the park and through the school. Nobody knows what it's for, but nobody wants to lose their spot.",
+   "opening": "Gus steps into a line of 3 people. Zoom out: 3,000 people.",
+   "conflict": "The line is so long that Gus misses Nora's birthday party to keep his place.",
+   "twist": "The line was following Gus. Everyone joined because they thought he knew where it was going.",
+   "ending": "At the very front is… the slide at the playground. Gus slides, and 3,000 people slide after him. \"Best day ever.\"",
+   "characters": [
+    "Gus",
+    "Nora",
+    "Jax"
+   ],
+   "major_events": [
+    "Gus joins",
+    "Line grows",
+    "Missing the party",
+    "The reveal: he's the leader",
+    "3,000 on the slide"
+   ],
+   "comedy": [
+    "escalation",
+    "deadpan world",
+    "crowd gags"
+   ],
+   "engine": "has it (crowd follows the leader, playground, slide)",
+   "similarity_warnings": [],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No 'joined a line that was following me' premise found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.46 competitor @Jenitsuu: In this town, I joined the army #story #roblox (youtu.be/qUWV-3SdjmU) [shared: joined]",
+    "0.43 competitor @TeamDeam: In This Town Everyone Had To Spin Around Every 30 Seconds... #roblox #robloxstory #usa (youtu.be/9pINxpceXwY) [shared: around, everyone]",
+    "0.36 competitor @AuraaRobloxx: The Kid Without A COSTUME SAVED Everyone 🎃 (youtu.be/ekgEZ8Oo3Ls) [shared: everyone, without]"
+   ]
+  },
+  {
+   "id": "I30",
+   "kind": "idea",
+   "episode_number": null,
+   "title": "The Vending Machine Won't Let Go",
+   "category": "Absurd everyday situation",
+   "premise": "Gus's chips get stuck in the school vending machine, hanging by one corner. Gus refuses to give up. He shakes it, tilts it, sings to it, and gets the whole school involved. It becomes the biggest event of the year.",
+   "opening": "Close-up: the chips swing… and stop. Gus's eye twitches.",
+   "conflict": "Ms. Pickett says anyone touching the machine gets detention, and the bell is in 5 minutes.",
+   "twist": "When the machine finally tips over, it doesn't drop the chips. It drops Jax, who was stuck inside after trying to steal them first.",
+   "ending": "The chips fall at last, and roll home into the dining room where Dad catches them in the floor. \"Best day ever,\" says Dad.",
+   "characters": [
+    "Gus",
+    "Jax",
+    "Ms. Pickett",
+    "Dad"
+   ],
+   "major_events": [
+    "Stuck chips",
+    "Gus's attempts",
+    "The school joins in",
+    "Jax falls out",
+    "Chips roll to Dad"
+   ],
+   "comedy": [
+    "commitment",
+    "escalation",
+    "callback twist (Dad says the catchphrase)"
+   ],
+   "engine": "has it (cafeteria/hallway, crowds, held props); needs build: vending machine prop",
+   "similarity_warnings": [
+    "AuraRoblox's 'He Got STUCK Inside A ___' series. Our Jax-inside-the-machine twist is one beat, not the premise."
+   ],
+   "originality": {
+    "verdict": "PASS",
+    "reason": "No stuck-vending-machine saga found."
+   },
+   "status": "idea - awaiting approval",
+   "auto_matches": [
+    "0.56 competitor @AuraaRobloxx: He Got STUCK Inside A CHIMNEY 🎅😱 (youtu.be/jozF-vQlY4g) [shared: inside, stuck]",
+    "0.45 competitor @micaroblox22: TEXT To Speech Emoji Groupchat Conversations | He’s Trying To Steal My Girlfriend In Roblox🤬 (youtu.be/I55T1c05T00) [shared: steal, trying]",
+    "0.43 competitor @disnats67: Gorilla stuck 5th grade for 30 Years 🦍 (youtu.be/7NPl1VmFXAo) [shared: stuck, year]",
+    "0.43 competitor @AuraaRobloxx: He Got STUCK Inside A Hollow TREE 😱 (youtu.be/lvXKG8G77nQ) [shared: inside, stuck]",
+    "0.37 competitor @AuraaRobloxx: He Got STUCK Inside A Giant Hamster BALL 😱 (youtu.be/-roFyVNRs98) [shared: inside, stuck]",
+    "0.34 competitor @micaroblox22: TEXT To Speech Emoji Groupchat Conversations | My Boyfriend Is Trying To Steal My One Million Robux🤯 (youtu.be/Z7nz5HExhjU) [shared: steal, trying]"
+   ]
+  }
+ ]
+}
