@@ -374,7 +374,7 @@ def _make_hole(aname):
 
 
 for aname in rigs:
-    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.08 for fr in frames):
+    if any(fr["actors"].get(aname, {}).get("loc", (0, 0, 0))[2] < -0.3 for fr in frames):
         _make_hole(aname)
 
 GROUND = {}      # (round x, round y) -> top of the floor there (sidewalks and paths sit above z = 0)

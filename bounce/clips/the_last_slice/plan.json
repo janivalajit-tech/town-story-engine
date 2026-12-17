@@ -1,0 +1,2697 @@
+{
+ "cast": {
+  "gus": "gus",
+  "jax": "jax",
+  "dad": "dad",
+  "lunchlady": "lunchlady",
+  "santa": "santa",
+  "pip": "pip",
+  "holly": "holly"
+ },
+ "beats": [
+  {
+   "text": "A lunch tray just ran out of the cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "gus": [
+     -9,
+     1,
+     -90
+    ],
+    "lunchlady": [
+     4,
+     -2,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "lunch tray",
+     "pos": [
+      -6.8,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -6.8,
+       2.5,
+       0
+      ],
+      [
+       1.0,
+       14.2,
+       2.5,
+       0
+      ],
+      [
+       2.2,
+       39.400000000000006,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -6.8,
+      2.5,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -6.8,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       1.0,
+       14.2,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       2.2,
+       39.400000000000006,
+       2.5,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      12,
+      1.2
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "lunchlady",
+     "do": "face",
+     "face": "smug",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": 0.8,
+     "on": {
+      "x": 13.15,
+      "y": 2.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": 1.4,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "lunchlady",
+     "size": "medium",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "With the last slice of pizza.",
+   "set": "cafeteria",
+   "place": {
+    "gus": [
+     -10,
+     1.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      0,
+      1.5,
+      0.1
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.5,
+      0.6
+     ],
+     "scale": 1.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "I'm Gus, and I have never left one crumb on my tray. Not one.",
+   "set": "cafeteria",
+   "place": {
+    "gus": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "wave",
+     "at": "w1",
+     "face": "grin"
+    },
+    {
+     "who": "gus",
+     "do": "hold",
+     "item": "tray",
+     "at": "w5"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "smug",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "medium",
+     "az": 10
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "So I chased it. Down the hallway.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     -14,
+     0.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -10.0,
+      2.0,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -10.0,
+       2.0,
+       0
+      ],
+      [
+       1.7142857142857142,
+       26.0,
+       2.0,
+       0
+      ],
+      [
+       2.914285714285714,
+       51.2,
+       2.0,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -10.0,
+      2.0,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -10.0,
+       2.0,
+       0,
+       0.75
+      ],
+      [
+       1.7142857142857142,
+       26.0,
+       2.0,
+       0,
+       0.75
+      ],
+      [
+       2.914285714285714,
+       51.2,
+       2.0,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      22,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Out the front door.",
+   "set": "school_hall",
+   "place": {
+    "gus": [
+     34,
+     0,
+     90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      40,
+      0,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       40,
+       0,
+       0
+      ],
+      [
+       "w3+0.5",
+       60,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      40,
+      0,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       40,
+       0,
+       0,
+       0.6
+      ],
+      [
+       "w3+0.5",
+       60,
+       0,
+       0,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      50,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Jax ran right behind me. He wanted that slice too.",
+   "set": "school_front",
+   "place": {
+    "gus": [
+     -12,
+     1,
+     -90
+    ],
+    "jax": [
+     -20,
+     1.8,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -8.0,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -8.0,
+       2.5,
+       0
+      ],
+      [
+       1.2380952380952381,
+       18.0,
+       2.5,
+       0
+      ],
+      [
+       2.4380952380952383,
+       43.2,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -8.0,
+      2.5,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -8.0,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       1.2380952380952381,
+       18.0,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       2.4380952380952383,
+       43.2,
+       2.5,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      14,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      6,
+      1.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": "w5"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The tray zipped through the park like a sled.",
+   "set": "park",
+   "place": {
+    "gus": [
+     -16,
+     1,
+     -90
+    ],
+    "jax": [
+     -22,
+     -1,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -13.8,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -13.8,
+       2.5,
+       0
+      ],
+      [
+       1.2380952380952381,
+       12.2,
+       2.5,
+       0
+      ],
+      [
+       2.4380952380952383,
+       37.400000000000006,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -13.8,
+      2.5,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -13.8,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       1.2380952380952381,
+       12.2,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       2.4380952380952383,
+       37.400000000000006,
+       2.5,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      10,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      4,
+      -1
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": 0.7,
+     "on": {
+      "x": 4.05,
+      "y": 2.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": 1.2999999999999998,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "A pigeon jumped on the pizza.",
+   "set": "park",
+   "place": {
+    "gus": [
+     -9,
+     1.5,
+     -90
+    ],
+    "jax": [
+     -12,
+     -1,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      0,
+      1.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -2,
+       1.5,
+       0
+      ],
+      [
+       "w1",
+       0,
+       1.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.5,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       -2,
+       1.5,
+       0,
+       0.6
+      ],
+      [
+       "w1",
+       0,
+       1.5,
+       0,
+       0.6
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pig",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3,
+      2.5,
+      -90
+     ],
+     "walk": [
+      [
+       "w1",
+       1.5,
+       2
+      ],
+      [
+       "w3",
+       0,
+       1.5
+      ]
+     ],
+     "z_keys": [
+      [
+       "w2",
+       0
+      ],
+      [
+       "w3",
+       0.8
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": "w4",
+     "on": "gus",
+     "size": "close",
+     "az": -30
+    }
+   ],
+   "not_shown": {
+    "jumped": "the pigeon jumps onto the tray (creature z_keys)"
+   }
+  },
+  {
+   "text": "The tray flipped, and the pigeon flew off.",
+   "set": "park",
+   "place": {
+    "gus": [
+     -9,
+     1.5,
+     -90
+    ],
+    "jax": [
+     -13,
+     2.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      0,
+      1.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       0,
+       1.5,
+       0,
+       0.1,
+       0
+      ],
+      [
+       "w2",
+       0,
+       1.5,
+       0,
+       3.0,
+       180
+      ],
+      [
+       "w3",
+       0,
+       1.5,
+       0,
+       0.1,
+       360
+      ],
+      [
+       "w7+0.3",
+       30,
+       1.5,
+       0,
+       0.1,
+       360
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      0,
+      1.5,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       0,
+       1.5,
+       0,
+       0.6,
+       0
+      ],
+      [
+       "w2",
+       0,
+       1.5,
+       0,
+       0.6,
+       180
+      ],
+      [
+       "w3",
+       0,
+       1.5,
+       0,
+       0.6,
+       360
+      ],
+      [
+       "w7+0.3",
+       30,
+       1.5,
+       0,
+       0.6,
+       360
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "pig",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0,
+      1.5,
+      -90
+     ],
+     "walk": [
+      [
+       "w4",
+       6,
+       -4
+      ],
+      [
+       "w7",
+       14,
+       -12
+      ]
+     ],
+     "z_keys": [
+      [
+       "0",
+       0.8
+      ],
+      [
+       "w4",
+       3
+      ],
+      [
+       "w7",
+       14
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "flew": "the pigeon flies off (creature rises with z_keys)"
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      6,
+      1.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      2,
+      2.5
+     ],
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "It shot straight through my house.",
+   "set": "driveway",
+   "place": {
+    "gus": [
+     -16,
+     1,
+     -90
+    ],
+    "jax": [
+     -22,
+     2,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -12.0,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -12.0,
+       2.5,
+       0
+      ],
+      [
+       1.3333333333333333,
+       16.0,
+       2.5,
+       0
+      ],
+      [
+       2.533333333333333,
+       41.2,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -12.0,
+      2.5,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -12.0,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       1.3333333333333333,
+       16.0,
+       2.5,
+       0,
+       0.75
+      ],
+      [
+       2.533333333333333,
+       41.2,
+       2.5,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      12,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      4,
+      2
+     ],
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Dad grabbed for it from the floor. He missed. He still lives in the floor.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     1,
+     0,
+     2.4
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      10,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       10,
+       2.5,
+       0
+      ],
+      [
+       "w2",
+       1.5,
+       2.5,
+       0
+      ],
+      [
+       "w6",
+       -14,
+       2.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      10,
+      2.5,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       10,
+       2.5,
+       0,
+       0.6
+      ],
+      [
+       "w2",
+       1.5,
+       2.5,
+       0,
+       0.6
+      ],
+      [
+       "w6",
+       -14,
+       2.5,
+       0,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": {
+      "larm.swing": 80,
+      "rarm.swing": 80
+     },
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sad",
+     "at": "w8"
+    },
+    {
+     "who": "dad",
+     "do": "wave",
+     "at": "w11",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the tray ran into a giant maze.",
+   "set": "maze_gate",
+   "look": "day",
+   "place": {
+    "gus": [
+     -10,
+     4,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -7.8,
+      5.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -7.8,
+       5.5,
+       0
+      ],
+      [
+       0.42857142857142855,
+       1.2,
+       5.5,
+       0
+      ],
+      [
+       1.6285714285714286,
+       26.4,
+       5.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -7.8,
+      5.5,
+      0.75
+     ],
+     "scale": 1.4,
+     "path": [
+      [
+       0,
+       -7.8,
+       5.5,
+       0,
+       0.75
+      ],
+      [
+       0.42857142857142855,
+       1.2,
+       5.5,
+       0,
+       0.75
+      ],
+      [
+       1.6285714285714286,
+       26.4,
+       5.5,
+       0,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      -1,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": 0.7,
+     "on": {
+      "x": 10.05,
+      "y": 5.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": 1.2999999999999998,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Jax went left. I went right. Wrong way.",
+   "set": "maze_hall",
+   "look": "day",
+   "place": {
+    "gus": [
+     3,
+     0,
+     -90
+    ],
+    "jax": [
+     -3,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -7,
+      -2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      7,
+      -2
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "gus",
+     "size": "close",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mile ten. Mile five hundred. Mile three thousand.",
+   "set": "baseplate",
+   "place": {
+    "gus": [
+     -20,
+     1.5,
+     -90
+    ],
+    "jax": [
+     -28,
+     2.5,
+     -90
+    ]
+   },
+   "signs": [
+    {
+     "text": "MILE 10",
+     "pos": [
+      0,
+      -4,
+      5
+     ],
+     "show": "w0",
+     "hide": "w2"
+    },
+    {
+     "text": "MILE 500",
+     "pos": [
+      0,
+      -4,
+      5
+     ],
+     "show": "w2",
+     "hide": "w5"
+    },
+    {
+     "text": "MILE 3,000",
+     "pos": [
+      0,
+      -4,
+      5
+     ],
+     "show": "w5"
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      20,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      12,
+      2.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "pain",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "pain",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": -1,
+      "yaw": 0
+     },
+     "size": "wide"
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Then it got cold. Really cold.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     -12,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      -1,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "gus",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w3"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "teary",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Snow. Elves. Santa's workshop. The North Pole.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     -5,
+     0,
+     20
+    ],
+    "holly": [
+     5,
+     0.5,
+     -20
+    ],
+    "santa": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "wave",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "holly",
+     "do": "wave",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "santa",
+     "do": "wave",
+     "at": "w2",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "holly",
+      "santa"
+     ],
+     "size": "wide",
+     "az": 0
+    },
+    {
+     "at": "w1",
+     "on": "pip",
+     "size": "close",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "santa",
+     "size": "medium",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The tray stopped.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     -10,
+     1.5,
+     -90
+    ],
+    "jax": [
+     -14,
+     -1.5,
+     -90
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -1,
+      1,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -10,
+       1,
+       0
+      ],
+      [
+       "w2",
+       -1,
+       1,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -1,
+      1,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       -10,
+       1,
+       0,
+       0.6
+      ],
+      [
+       "w2",
+       -1,
+       1,
+       0,
+       0.6
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      -4,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      -7,
+      -1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": {
+      "x": -1,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "medium"
+    }
+   ]
+  },
+  {
+   "text": "And out walked our lunch lady. Right next to Santa. She works for him.",
+   "set": "north_pole",
+   "place": {
+    "lunchlady": [
+     -1,
+     -6,
+     10
+    ],
+    "santa": [
+     -6,
+     0.5,
+     20
+    ],
+    "gus": [
+     5,
+     1.5,
+     -30
+    ],
+    "jax": [
+     9,
+     -0.5,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      1,
+      1,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       1,
+       1,
+       0
+      ],
+      [
+       "w1",
+       1,
+       1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      1,
+      1,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0.6
+      ],
+      [
+       "w1",
+       1,
+       1,
+       0,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "walk",
+     "to": [
+      -2.5,
+      0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "lunchlady",
+     "do": "wave",
+     "at": "w7",
+     "face": "smug"
+    },
+    {
+     "who": "santa",
+     "do": "nod",
+     "at": "w9"
+    },
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lunchlady",
+     "size": "medium",
+     "az": 0,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "gus",
+      "jax"
+     ],
+     "size": "medium",
+     "az": -30
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lunchlady",
+      "santa"
+     ],
+     "size": "medium",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Every lunch nobody finishes runs here, to feed the elves.",
+   "set": "north_pole",
+   "place": {
+    "pip": [
+     -3,
+     0.5,
+     10
+    ],
+    "holly": [
+     3,
+     0.5,
+     -10
+    ],
+    "lunchlady": [
+     -7,
+     -1,
+     20
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "lunch tray",
+     "pos": [
+      16,
+      2,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       16,
+       2,
+       0
+      ],
+      [
+       "w4",
+       -1.5,
+       2,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      16,
+      2,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       16,
+       2,
+       0,
+       0.6
+      ],
+      [
+       "w4",
+       -1.5,
+       2,
+       0,
+       0.6
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -18,
+      1,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -18,
+       1,
+       0
+      ],
+      [
+       "w5",
+       1.5,
+       1,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      -18,
+      1,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       -18,
+       1,
+       0,
+       0.6
+      ],
+      [
+       "w5",
+       1.5,
+       1,
+       0,
+       0.6
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      20,
+      3,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       20,
+       3,
+       0
+      ],
+      [
+       "w6",
+       6,
+       3,
+       0
+      ]
+     ],
+     "scale": 1.4
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      20,
+      3,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       20,
+       3,
+       0,
+       0.6
+      ],
+      [
+       "w6",
+       6,
+       3,
+       0,
+       0.6
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "pip",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w7",
+     "until": "w10"
+    },
+    {
+     "who": "holly",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w8",
+     "until": "w10"
+    },
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 1.5,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "pip",
+      "holly"
+     ],
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "lunchlady",
+     "size": "medium",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized. The tray wasn't running from me.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     0,
+     1,
+     0
+    ],
+    "jax": [
+     7,
+     2,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2.5,
+      3,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       2.5,
+       3,
+       0
+      ],
+      [
+       "w1",
+       2.5,
+       3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "pizza",
+     "pos": [
+      2.5,
+      3,
+      0.6
+     ],
+     "path": [
+      [
+       0,
+       2.5,
+       3,
+       0,
+       0.6
+      ],
+      [
+       "w1",
+       2.5,
+       3,
+       0,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "gus",
+     "do": "point",
+     "xy": [
+      6,
+      2
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      4.5,
+      2.5
+     ],
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "close",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "gus",
+      "jax"
+     ],
+     "size": "medium",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "It was Jax's tray. Jax never finishes his lunch. His face went red.",
+   "set": "north_pole",
+   "place": {
+    "jax": [
+     0,
+     1,
+     0
+    ],
+    "gus": [
+     -4,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "tray",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "furious",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "jax",
+      "gus"
+     ],
+     "size": "medium",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "jax",
+     "size": "close",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Santa gave the last slice to the kid with the cleanest tray. Me.",
+   "set": "north_pole",
+   "place": {
+    "santa": [
+     -3,
+     0,
+     30
+    ],
+    "gus": [
+     3,
+     1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "give",
+     "to": "gus",
+     "item": "pizza_slice",
+     "at": "w1"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": "w11"
+    },
+    {
+     "who": "gus",
+     "do": "hop",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "medium",
+     "az": 40
+    },
+    {
+     "at": "w8",
+     "on": "gus",
+     "size": "medium",
+     "az": -40
+    },
+    {
+     "at": "w11",
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      4.2,
+      2.4,
+      0.1
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I took one bite. It was frozen solid.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gus",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "pain",
+     "at": "w6"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "gus",
+     "size": "close",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I couldn't finish it. And my tray started running.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     0,
+     1,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -2,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -2,
+       2.5,
+       0
+      ],
+      [
+       "w6",
+       -2,
+       2.5,
+       0
+      ],
+      [
+       "w8+0.4",
+       22,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0,
+     "until": "w8"
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      10,
+      2
+     ],
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": -2,
+      "y": 2.5,
+      "yaw": 0
+     },
+     "size": "medium"
+    },
+    {
+     "at": "w8",
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true,
+     "pose_at": "w8+0.4"
+    }
+   ]
+  },
+  {
+   "text": "Best day ever.",
+   "set": "north_pole",
+   "place": {
+    "gus": [
+     -8,
+     1,
+     -90
+    ],
+    "jax": [
+     -2,
+     -2,
+     -10
+    ],
+    "santa": [
+     4,
+     -3,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      -4.0,
+      2.5,
+      0.1
+     ],
+     "path": [
+      [
+       0,
+       -4.0,
+       2.5,
+       0
+      ],
+      [
+       1.0476190476190477,
+       18.0,
+       2.5,
+       0
+      ],
+      [
+       2.2476190476190476,
+       43.2,
+       2.5,
+       0
+      ]
+     ],
+     "scale": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "gus",
+     "do": "run",
+     "to": [
+      14,
+      1
+     ],
+     "at": 0
+    },
+    {
+     "who": "gus",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gus",
+     "size": "medium",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  }
+ ]
+}
