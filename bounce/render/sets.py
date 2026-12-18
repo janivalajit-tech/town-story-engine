@@ -89,6 +89,12 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     ambient=dict(color="#b48ad8", strength=0.55),
     sky=[(0.0, "#ffcf8a"), (0.05, "#ff9a62"), (0.2, "#e2607a"), (0.55, "#6a4aa8"), (1.0, "#2d2a6e")],
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
+LOOKS["library"] = dict(       # spooky grand library: dark warm, saturated, glowing lanterns (Peter-style)
+    exposure=0.0, sat=1.18, contrast=0.1, lift=(0.0, 0.0, 0.0),
+    bloom=0.7, bloom_threshold=0.8, bloom_size=0.65, haze=None,
+    dof=((16.0, 1.5), (10.0, 5.0), (5.5, 8.0)),
+    sun=dict(energy=0.0, elev=60.0, az=-30.0, color="#ffd9a0", angle=6.0, shadow=False),
+    ambient=dict(color="#7a5a48", strength=0.45), lights=1.0, night=True)
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
