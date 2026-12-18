@@ -8,6 +8,7 @@ Collected 2026-12-16 from each channel's public Shorts and Videos lists. Shorts 
 - [notes_visual.md](notes_visual.md): per-channel notes from video frames
 - [ROBLOX_DASHBOARD_REPORT.md](ROBLOX_DASHBOARD_REPORT.md): best and worst of the 76 Roblox channels on the Shorts Scout dashboard (2026-12-17)
 - [VIRAL_FRAMES_ANALYSIS.md](VIRAL_FRAMES_ANALYSIS.md): frames from the 12 most-viewed Roblox story Shorts on Shorts Scout, and what they share (2026-12-17)
+- [PETER_LIBRARY_BREAKDOWN.md](PETER_LIBRARY_BREAKDOWN.md): full measured breakdown of Peter's "TRAPPED In a Library for 200 YEARS" (cuts, camera, effects, voice speed, sound, story structure) (2026-12-18)
 - [candidates.json](candidates.json): the 63 Shorts studied, by channel
 - `raw/boards/<channel>.jpg`: frame boards for each channel
 
