@@ -92,6 +92,11 @@ def build(rng, lk):
     # side walls of real Roblox bookshelves, two high, facing into the hall
     _shelves_along(X0 + 1.2, Y0 + 1, Y1 - 1, yaw=90)
     _shelves_along(X1 - 1.2, Y0 + 1, Y1 - 1, yaw=-90)
+    x = X0 + 4.0                                     # the entrance wall too (reverse shots look this way)
+    while x <= X1 - 4.0:
+        for r in range(2):
+            K.place(SHELF, (x, Y1 - 1.2, r * 9.0), yaw=0)
+        x += 6.0
     # free-standing stacks: aisles to hide in, both sides of the carpet, behind the stage
     for yy in (-14.0, -26.0, -36.0):
         _shelf_row(X0 + 3.0, -5.0, yy, 0)
